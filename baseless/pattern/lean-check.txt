@@ -1,0 +1,19 @@
+'Baseless.baseless_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.prefix_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.length_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.example_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.square_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.nonsquare_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound peak sampled anonymous KiB 209600
+'Baseless.Intervals.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intervals peak sampled anonymous KiB 165604
+'Baseless.Multisets.conjecture_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Enumeration peak sampled anonymous KiB 188080
+'Baseless.Witnesses.small_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Witnesses.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Witnesses.through_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+Witnesses peak sampled anonymous KiB 185104

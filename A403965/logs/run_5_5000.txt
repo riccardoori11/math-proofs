@@ -1,0 +1,6 @@
+HIT A403966 n=5 p=7
+progress p=1231 primes=200 vals=57121 modp0=108 modp0_66=98 sum(vals/p^2)=0.65216 cpu=0.0s
+HIT A403966 n=1589 p=1709
+progress p=2753 primes=400 vals=256861 modp0=195 modp0_66=215 sum(vals/p^2)=0.70494 cpu=0.2s
+progress p=4423 primes=600 vals=616267 modp0=298 modp0_66=335 sum(vals/p^2)=0.73326 cpu=0.4s
+DONE P0=5 P1=5000 stride=1 off=0 primes=667 lastp=4999 vals=774399 modp0=333 modp0_66=370 sum=0.74037 cpu=0.6s

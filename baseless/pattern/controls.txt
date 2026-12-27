@@ -1,0 +1,6 @@
+admitted value 324224 tail depth 2 accepted True
+admitted value 324224 tail depth 3 accepted True
+admitted value 324224 tail depth 4 accepted True
+admitted value 324225 tail depth 2 accepted True
+admitted value 324225 tail depth 3 accepted False
+admitted value 324225 tail depth 4 accepted False

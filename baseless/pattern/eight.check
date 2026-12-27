@@ -1,0 +1,15 @@
+power=73 distinct=71 cpu=0.003
+power=5329 distinct=1506 cpu=0.003
+power=389017 distinct=17596 cpu=0.010
+power=28398241 distinct=140452 cpu=0.040
+b=73 length=8 end cpu=0.423
+power=103 distinct=101 cpu=0.002
+power=10609 distinct=2944 cpu=0.002
+power=1092727 distinct=46671 cpu=0.009
+power=112550881 distinct=499661 cpu=0.112
+b=103 length=8 end cpu=2.496
+power=107 distinct=105 cpu=0.002
+power=11449 distinct=3178 cpu=0.002
+power=1225043 distinct=52271 cpu=0.010
+power=131079601 distinct=580170 cpu=0.132
+b=107 length=8 end cpu=3.254

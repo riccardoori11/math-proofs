@@ -1,0 +1,23 @@
+import Leanproofs.Baseless.Spec
+
+/-!
+# A verified pruned search for baseless numbers
+
+`search b D` lists all baseless `a` in base `b` whose base-`b` digits are all `≥ 1` and number at
+most `D`; see `search_sound` and `search_complete`.
+
+Depth-first search over big-endian digit strings. A state is `(F, V)`, the value of the
+"add then multiply" fold and the numeric value of the prefix, with `m` digits still to come.
+For a suffix `s` of `m ≥ 1` digits in `[1,c]`, `c = b - 1`, with product `P`, a solution needs
+`F * P + fList s = V * b^m + value s`, where
+
+* `P ≤ fList s ≤ P * (m + c - 1)`, `fList s ≤ c^2 + … + c^(m+1)`, `P ≤ c^m`;
+* `1 + b + … + b^(m-1) ≤ value s ≤ b^m - 1`.
+
+This confines `P` to an explicit interval `[lo,hi]`. The branch is cut if the interval is empty, or
+if it contains no product of `m` digits. The latter is read off a precomputed table of all products
+`P` of `m` digits with `b^m ≤ P * K`, consulted only when `b^m ≤ lo * K`. All arithmetic is exact.
+-/
+
+namespace Baseless
+

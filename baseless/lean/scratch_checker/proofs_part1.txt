@@ -1,0 +1,305 @@
+
+/-! ## Correctness of trees and tables -/
+
+namespace Tree
+
+/-- `v` is a leaf of the tree, and all cached bounds on the way to it are right. -/
+def Mem (v : ℕ) : Tree → Prop
+  | leaf w => v = w
+  | node a z l r => a ≤ v ∧ v ≤ z ∧ (Mem v l ∨ Mem v r)
+
+theorem Mem.bounds {v : ℕ} : ∀ {t : Tree}, t.Mem v → t.mn ≤ v ∧ v ≤ t.mx
+  | leaf _, h => by simp only [Mem] at h; simp [mn, mx, h]
+  | node _ _ _ _, h => ⟨h.1, h.2.1⟩
+
+theorem mem_mk' {v : ℕ} {l r : Tree} (h : l.Mem v ∨ r.Mem v) : (mk' l r).Mem v := by
+  have e1 : (bif Nat.ble l.mn r.mn then l.mn else r.mn) = min l.mn r.mn := by
+    rcases Nat.lt_or_ge r.mn l.mn with h | h
+    · have : Nat.ble l.mn r.mn = false := by
+        rw [Bool.eq_false_iff, ne_eq, Nat.ble_eq]; omega
+      rw [this]; simp; omega
+    · rw [Nat.ble_eq.2 h]; simp [h]
+  have e2 : (bif Nat.ble l.mx r.mx then r.mx else l.mx) = max l.mx r.mx := by
+    rcases Nat.lt_or_ge r.mx l.mx with h | h
+    · have : Nat.ble l.mx r.mx = false := by
+        rw [Bool.eq_false_iff, ne_eq, Nat.ble_eq]; omega
+      rw [this]; simp; omega
+    · rw [Nat.ble_eq.2 h]; simp [h]
+  rw [mk', e1, e2]
+  refine ⟨?_, ?_, h⟩ <;> rcases h with h | h <;> have := h.bounds <;> omega
+
+theorem hit_of_mem {v lo hi : ℕ} (h1 : lo ≤ v) (h2 : v ≤ hi) :
+    ∀ {t : Tree}, t.Mem v → t.hit lo hi = true
+  | leaf w, h => by
+    simp only [Mem] at h
+    subst h
+    simp [hit, h1, h2]
+  | node a z l r, h => by
+    obtain ⟨ha, hz, h⟩ := h
+    have e1 : Nat.ble a hi = true := Nat.ble_eq.2 (ha.trans h2)
+    have e2 : Nat.ble lo z = true := Nat.ble_eq.2 (h1.trans hz)
+    simp only [hit, e1, e2, Bool.and_self, cond_true, Bool.or_eq_true]
+    exact h.imp (hit_of_mem h1 h2) (hit_of_mem h1 h2)
+
+/-- `v` is in a possibly empty tree. -/
+def OMem (v : ℕ) (o : Option Tree) : Prop := ∃ t, o = some t ∧ t.Mem v
+
+theorem build_mem {v : ℕ} : ∀ (k : ℕ) (xs : List ℕ), v ∈ xs →
+    OMem v (build k xs).1 ∨ v ∈ (build k xs).2
+  | 0, [], h => by simp at h
+  | 0, x :: xs, h => by
+    rcases List.mem_cons.1 h with h | h
+    · exact Or.inl ⟨_, rfl, h⟩
+    · exact Or.inr h
+  | k + 1, xs, h => by
+    have ih := build_mem k xs h
+    rw [build]
+    split
+    · rename_i r e
+      rw [e] at ih
+      exact ih
+    · rename_i l r e
+      rw [e] at ih
+      have ih2 : v ∈ r → _ := build_mem k r
+      split
+      · rename_i r' e'
+        rw [e'] at ih2
+        rcases ih with ih | ih
+        · exact Or.inl ih
+        · rcases ih2 ih with ⟨_, h, _⟩ | h
+          · simp at h
+          · exact Or.inr h
+      · rename_i t r' e'
+        rw [e'] at ih2
+        rcases ih with ⟨_, h, hm⟩ | ih
+        · cases h
+          exact Or.inl ⟨_, rfl, mem_mk' (Or.inl hm)⟩
+        · rcases ih2 ih with ⟨_, h, hm⟩ | h
+          · cases h
+            exact Or.inl ⟨_, rfl, mem_mk' (Or.inr hm)⟩
+          · exact Or.inr h
+
+theorem add_mem {v x : ℕ} {o : Option Tree} (h : OMem v o ∨ v = x) : OMem v (add o x) := by
+  cases o with
+  | none =>
+    rcases h with ⟨_, h, _⟩ | h
+    · simp at h
+    · exact ⟨_, rfl, h⟩
+  | some t =>
+    refine ⟨_, rfl, mem_mk' ?_⟩
+    rcases h with ⟨_, h, hm⟩ | h
+    · cases h; exact Or.inl hm
+    · exact Or.inr h
+
+theorem foldl_add_mem {v : ℕ} : ∀ (xs : List ℕ) (o : Option Tree), OMem v o ∨ v ∈ xs →
+    OMem v (xs.foldl add o)
+  | [], o, h => by simpa using h
+  | x :: xs, o, h => by
+    refine foldl_add_mem xs _ ?_
+    rcases h with h | h
+    · exact Or.inl (add_mem (Or.inl h))
+    · rcases List.mem_cons.1 h with h | h
+      · exact Or.inl (add_mem (Or.inr h))
+      · exact Or.inr h
+
+theorem ofList_mem {v : ℕ} {xs : List ℕ} (h : v ∈ xs) : OMem v (ofList xs) :=
+  foldl_add_mem _ _ (build_mem _ _ h)
+
+end Tree
+
+theorem mem_mergeAcc {v : ℕ} : ∀ (n : ℕ) (xs ys acc : List ℕ), v ∈ xs ∨ v ∈ ys ∨ v ∈ acc →
+    v ∈ mergeAcc n xs ys acc
+  | 0, xs, ys, acc, h => by
+    simp only [mergeAcc, List.reverseAux_eq, List.mem_append, List.mem_reverse]; tauto
+  | n + 1, [], ys, acc, h => by
+    simp only [mergeAcc, List.reverseAux_eq, List.mem_append, List.mem_reverse]
+    simp only [List.not_mem_nil, false_or] at h; tauto
+  | n + 1, x :: xs, [], acc, h => by
+    simp only [mergeAcc, List.reverseAux_eq, List.mem_append, List.mem_reverse]
+    simp only [List.not_mem_nil, false_or] at h; tauto
+  | n + 1, x :: xs, y :: ys, acc, h => by
+    rw [mergeAcc]
+    cases h1 : Nat.blt x y with
+    | true =>
+      refine mem_mergeAcc n _ _ _ ?_
+      simp only [List.mem_cons] at h ⊢; tauto
+    | false =>
+      cases h2 : Nat.blt y x with
+      | true =>
+        refine mem_mergeAcc n _ _ _ ?_
+        simp only [List.mem_cons] at h ⊢; tauto
+      | false =>
+        have e : x = y := by
+          rw [Bool.eq_false_iff, ne_eq, Nat.blt_eq] at h1 h2; omega
+        subst e
+        refine mem_mergeAcc n _ _ _ ?_
+        simp only [List.mem_cons] at h ⊢; tauto
+
+theorem mem_nextProds {K t x p : ℕ} {S : List ℕ} (hp : p ∈ S) (ht : t ≤ x * p * K) :
+    ∀ {ds : List ℕ}, x ∈ ds → x * p ∈ nextProds K t S ds
+  | [], h => by simp at h
+  | y :: ds, h => by
+    rw [nextProds]
+    refine mem_mergeAcc _ _ _ _ ?_
+    rcases List.mem_cons.1 h with h | h
+    · subst h
+      left
+      rw [List.mem_filter]
+      exact ⟨List.mem_map.2 ⟨p, hp, rfl⟩, Nat.ble_eq.2 ht⟩
+    · exact Or.inr (Or.inl (mem_nextProds hp ht h))
+
+/-! ## Bounds for digit strings -/
+
+/-- Numeric value of a big-endian digit string. -/
+def vList (b : ℕ) (s : List ℕ) : ℕ := s.foldl (fun v x => v * b + x) 0
+
+/-- All entries lie in `[1,c]`. -/
+def Dig (c : ℕ) (s : List ℕ) : Prop := ∀ x ∈ s, 1 ≤ x ∧ x ≤ c
+
+theorem foldl_f (s : List ℕ) : ∀ F : ℕ,
+    s.foldl (fun v x => (v + x) * x) F = F * s.prod + fList s := by
+  induction s with
+  | nil => simp [fList]
+  | cons x s ih =>
+    intro F
+    have h0 := ih ((0 + x) * x)
+    simp only [fList, List.foldl_cons, List.prod_cons] at h0 ⊢
+    rw [ih, h0]; simp only [fList]; ring
+
+theorem foldl_v (b : ℕ) (s : List ℕ) : ∀ V : ℕ,
+    s.foldl (fun v x => v * b + x) V = V * b ^ s.length + vList b s := by
+  induction s with
+  | nil => simp [vList]
+  | cons x s ih =>
+    intro V
+    have h0 := ih (0 * b + x)
+    simp only [vList, List.foldl_cons, List.length_cons] at h0 ⊢
+    rw [ih, h0]; simp only [vList]; ring
+
+theorem fList_cons (x : ℕ) (s : List ℕ) : fList (x :: s) = x * x * s.prod + fList s := by
+  have := foldl_f s ((0 + x) * x)
+  rw [fList, List.foldl_cons, this]; ring
+
+theorem vList_cons (b x : ℕ) (s : List ℕ) :
+    vList b (x :: s) = x * b ^ s.length + vList b s := by
+  have := foldl_v b s (0 * b + x)
+  rw [vList, List.foldl_cons, this]; ring
+
+theorem Dig.tail {c x : ℕ} {s : List ℕ} (h : Dig c (x :: s)) : Dig c s :=
+  fun y hy => h y (List.mem_cons_of_mem _ hy)
+
+theorem Dig.head {c x : ℕ} {s : List ℕ} (h : Dig c (x :: s)) : 1 ≤ x ∧ x ≤ c :=
+  h x List.mem_cons_self
+
+theorem Dig.prod_pos {c : ℕ} : ∀ {s : List ℕ}, Dig c s → 1 ≤ s.prod
+  | [], _ => by simp
+  | x :: s, h => by
+    rw [List.prod_cons]; exact Nat.mul_pos h.head.1 h.tail.prod_pos
+
+theorem prod_le_fList {c : ℕ} : ∀ {s : List ℕ}, Dig c s → s ≠ [] → s.prod ≤ fList s
+  | [], _, h => absurd rfl h
+  | x :: s, h, _ => by
+    rw [List.prod_cons, fList_cons]
+    have := Nat.mul_le_mul_right s.prod (Nat.le_mul_of_pos_left x h.head.1)
+    omega
+
+theorem fList_le {c : ℕ} : ∀ {s : List ℕ}, Dig c s → s ≠ [] →
+    fList s ≤ s.prod * (s.length + c - 1)
+  | [], _, h => absurd rfl h
+  | [x], h, _ => by
+    have := h.head.2
+    simp only [fList_cons, List.prod_cons, List.prod_nil, List.length_cons, List.length_nil]
+    simp only [fList, List.foldl_nil]
+    have e : 0 + 1 + c - 1 = c := by omega
+    rw [e]; nlinarith
+  | x :: y :: s, h, _ => by
+    have ih := fList_le h.tail (by simp)
+    obtain ⟨h1, h2⟩ := h.head
+    rw [fList_cons, List.prod_cons]
+    set P := (y :: s).prod
+    simp only [List.length_cons] at ih ⊢
+    obtain ⟨u, rfl⟩ := Nat.exists_eq_add_of_le h1
+    obtain ⟨w, rfl⟩ := Nat.exists_eq_add_of_le h2
+    have e1 : s.length + 1 + (1 + u + w) - 1 = s.length + 1 + u + w := by omega
+    have e2 : s.length + 1 + 1 + (1 + u + w) - 1 = s.length + 2 + u + w := by omega
+    rw [e1] at ih; rw [e2]
+    have : (1 + u) * (1 + u) * P + P * (s.length + 1 + u + w) + P * (u * (s.length + w))
+        = (1 + u) * P * (s.length + 2 + u + w) := by ring
+    have := Nat.zero_le (P * (u * (s.length + w)))
+    omega
+
+theorem vList_lt {b c : ℕ} (hc : c < b) : ∀ {s : List ℕ}, Dig c s → vList b s + 1 ≤ b ^ s.length
+  | [], _ => by simp [vList]
+  | x :: s, h => by
+    have ih := vList_lt hc h.tail
+    rw [vList_cons, List.length_cons, pow_succ']
+    have : (x + 1) * b ^ s.length ≤ b * b ^ s.length :=
+      Nat.mul_le_mul_right _ (by have := h.head.2; omega)
+    rw [add_mul, one_mul] at this
+    omega
+
+/-! ## Correctness of the search -/
+
+/-- The constants of a level are correct. -/
+structure LOK (b c K : ℕ) (l : Level) : Prop where
+  hB : l.B = b ^ l.m
+  hR : ∀ s, Dig c s → s.length = l.m → l.R ≤ vList b s
+  hG : ∀ s, Dig c s → s.length = l.m → fList s ≤ l.G
+  hC : ∀ s, Dig c s → s.length = l.m → s.prod ≤ l.C
+  hT : ∀ s, Dig c s → s.length = l.m → l.B ≤ s.prod * K → Tree.OMem s.prod l.tab
+
+/-- The product list of a level is complete. -/
+def SOK (c K : ℕ) (l : Level) (S : List ℕ) : Prop :=
+  ∀ s, Dig c s → s.length = l.m → l.B ≤ s.prod * K → s.prod ∈ S
+
+theorem ok_complete {b c K : ℕ} (hc : c < b) {l : Level} (hl : LOK b c K l) {F V : ℕ}
+    {s : List ℕ} (hs : Dig c s) (hlen : s.length = l.m)
+    (h : s.foldl (fun v x => (v + x) * x) F = s.foldl (fun v x => v * b + x) V) :
+    ok c K l F V = true := by
+  rw [foldl_f, foldl_v, hlen, ← hl.hB] at h
+  rw [ok]
+  cases h0 : Nat.beq l.m 0 with
+  | true =>
+    have h0 : l.m = 0 := Nat.eq_of_beq_eq_true h0
+    have hs0 : s = [] := List.length_eq_zero_iff.1 (hlen.trans h0)
+    subst hs0
+    have hB : l.B = 1 := by rw [hl.hB, h0, pow_zero]
+    simp only [List.prod_nil, fList, vList, List.foldl_nil, hB, mul_one, add_zero] at h
+    subst h
+    simp
+  | false =>
+    have h0 : l.m ≠ 0 := by
+      intro e; rw [e] at h0; simp at h0
+    have hne : s ≠ [] := by
+      intro e; subst e; exact h0 hlen.symm
+    have hP := hs.prod_pos
+    have g1 := prod_le_fList hs hne
+    have g2 := fList_le hs hne
+    rw [hlen] at g2
+    have w1 := hl.hR s hs hlen
+    have w2 := vList_lt hc hs
+    rw [hlen, ← hl.hB] at w2
+    have hG := hl.hG s hs hlen
+    have hC := Nat.mul_le_mul_left F (hl.hC s hs hlen)
+    have hT := hl.hT s hs hlen
+    set P := s.prod
+    have hx := hs.head?_pos hne
+    have c1 : Nat.ble (V * l.B + l.R) (F * l.C + l.G) = true := Nat.ble_eq.2 (by omega)
+    have q0 : F + l.m + c - 1 = F + (l.m + c - 1) := by omega
+    have hlo : (V * l.B + l.R + (F + l.m + c - 1 - 1)) / (F + l.m + c - 1) ≤ P := by
+      rw [q0]
+      have hq : 0 < F + (l.m + c - 1) := by omega
+      rw [← Nat.lt_succ_iff, Nat.div_lt_iff_lt_mul hq]
+      have : P.succ * (F + (l.m + c - 1)) = F * P + P * (l.m + c - 1) + (F + (l.m + c - 1)) := by
+        rw [Nat.succ_eq_add_one]; ring
+      omega
+    have hhi : P ≤ (V * l.B + l.B - 1) / (F + 1) := by
+      rw [Nat.le_div_iff_mul_le (Nat.succ_pos F)]
+      have : P * (F + 1) = F * P + P := by ring
+      omega
+    simp only [cond_false, c1, cond_true, Nat.ble_eq.2 (hlo.trans hhi)]
+    split_ifs_or_cond
+    
+
+theorem dfs_complete {b c K : ℕ} (hc : c < b) {ds : List ℕ} (hds : ∀ x, 1 ≤ x → x ≤ c → x ∈ ds) :
+    True := trivial

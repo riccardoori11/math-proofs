@@ -1,0 +1,8 @@
+done b=4 hits=3 sets=8 deep=0 wall=0.00 [6, 27, 46]
+done b=5 hits=2 sets=21 deep=0 wall=0.00 [12, 64]
+done b=6 hits=1 sets=52 deep=0 wall=0.00 [160]
+done b=10 hits=1 sets=1229 deep=5 wall=0.02 [8385]
+done b=13 hits=2 sets=10213 deep=34 wall=0.01 [784, 1484]
+done b=17 hits=2 sets=137974 deep=601 wall=0.03 [721, 12384]
+done b=20 hits=4 sets=851669 deep=2882 wall=0.06 [45, 1026, 2245, 29030]
+done b=24 hits=2 sets=8384331 deep=23218 wall=0.81 [323844, 4441303293]

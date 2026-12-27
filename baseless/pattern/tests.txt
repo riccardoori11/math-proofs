@@ -1,0 +1,6 @@
+plain.cpp 4..20 complete lists agree
+pattern.cpp 4..20 complete lists agree
+independent.c 4..20 complete lists agree
+Witness checks through 7 digits, bases 4..29 passed
+Fixed-length product joins agree across 91 length/base cases
+All checks passed with undefined-behavior sanitization enabled.

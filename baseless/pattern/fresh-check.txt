@@ -1,0 +1,41 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Leanproofs/Baseless/Spec peak sampled anonymous KiB 156752
+[0, 0, 1, 5, 9, 13, 18, 24, 30, 36, 42, 49, 56, 63, 70, 77, 84, 92, 100, 107, 115, 123, 131, 140, 148, 156, 165]
+'Baseless.digits_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.len_le_dmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leanproofs/Baseless/Lemmas peak sampled anonymous KiB 160820
+'Baseless.search_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.search_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.search_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.search_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leanproofs/Baseless/Checker peak sampled anonymous KiB 864456
+'Baseless.uniqueBase_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.uniqueBase_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.conjecture_of_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leanproofs/Baseless/Final peak sampled anonymous KiB 155440
+Fast peak sampled anonymous KiB 34488
+'Baseless.baseless_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.prefix_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.length_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.example_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.square_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.nonsquare_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bound peak sampled anonymous KiB 199496
+'Baseless.Intervals.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Intervals.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intervals peak sampled anonymous KiB 165484
+'Baseless.Multisets.conjecture_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Enumeration peak sampled anonymous KiB 188080
+'Baseless.Witnesses.small_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Witnesses.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Baseless.Witnesses.through_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+Witnesses peak sampled anonymous KiB 185144
+'Fast38.unique38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fast38.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fast38.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fast38.verify_iff_regions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fast38.exact_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+FastProof peak sampled anonymous KiB 192312

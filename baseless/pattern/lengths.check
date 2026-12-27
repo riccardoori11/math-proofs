@@ -1,0 +1,384 @@
+power=27 distinct=25 cpu=0.002
+b=27 length=2 end cpu=0.002
+power=27 distinct=25 cpu=0.003
+power=729 distinct=212 cpu=0.003
+b=27 length=3 end cpu=0.003
+power=27 distinct=25 cpu=0.003
+power=729 distinct=212 cpu=0.003
+b=27 length=4 end cpu=0.004
+power=27 distinct=25 cpu=0.003
+power=729 distinct=212 cpu=0.003
+power=19683 distinct=1038 cpu=0.004
+b=27 length=5 end cpu=0.005
+power=27 distinct=25 cpu=0.003
+power=729 distinct=212 cpu=0.003
+power=19683 distinct=1038 cpu=0.004
+b=27 length=6 end cpu=0.005
+power=27 distinct=25 cpu=0.002
+power=729 distinct=212 cpu=0.002
+power=19683 distinct=1038 cpu=0.002
+power=531441 distinct=3624 cpu=0.003
+b=27 length=7 end cpu=0.009
+power=27 distinct=25 cpu=0.002
+power=729 distinct=212 cpu=0.002
+power=19683 distinct=1038 cpu=0.002
+power=531441 distinct=3624 cpu=0.002
+b=27 length=8 end cpu=0.007
+power=27 distinct=25 cpu=0.002
+power=729 distinct=212 cpu=0.002
+power=19683 distinct=1038 cpu=0.002
+power=531441 distinct=3624 cpu=0.003
+power=14348907 distinct=10008 cpu=0.004
+b=27 length=9 end cpu=0.012
+power=28 distinct=26 cpu=0.002
+b=28 length=2 end cpu=0.002
+power=28 distinct=26 cpu=0.001
+power=784 distinct=226 cpu=0.001
+b=28 length=3 end cpu=0.001
+power=28 distinct=26 cpu=0.001
+power=784 distinct=226 cpu=0.001
+b=28 length=4 end cpu=0.001
+power=28 distinct=26 cpu=0.001
+power=784 distinct=226 cpu=0.001
+power=21952 distinct=1131 cpu=0.001
+b=28 length=5 end cpu=0.002
+power=28 distinct=26 cpu=0.001
+power=784 distinct=226 cpu=0.001
+power=21952 distinct=1131 cpu=0.001
+b=28 length=6 end cpu=0.002
+power=28 distinct=26 cpu=0.001
+power=784 distinct=226 cpu=0.001
+power=21952 distinct=1131 cpu=0.001
+power=614656 distinct=4030 cpu=0.002
+b=28 length=7 end cpu=0.007
+power=28 distinct=26 cpu=0.001
+power=784 distinct=226 cpu=0.001
+power=21952 distinct=1131 cpu=0.002
+power=614656 distinct=4030 cpu=0.002
+b=28 length=8 end cpu=0.008
+power=28 distinct=26 cpu=0.001
+power=784 distinct=226 cpu=0.001
+power=21952 distinct=1131 cpu=0.002
+power=614656 distinct=4030 cpu=0.002
+power=17210368 distinct=11357 cpu=0.004
+b=28 length=9 end cpu=0.011
+power=29 distinct=27 cpu=0.001
+b=29 length=2 end cpu=0.001
+power=29 distinct=27 cpu=0.001
+power=841 distinct=239 cpu=0.001
+b=29 length=3 end cpu=0.001
+power=29 distinct=27 cpu=0.001
+power=841 distinct=239 cpu=0.001
+b=29 length=4 end cpu=0.001
+power=29 distinct=27 cpu=0.001
+power=841 distinct=239 cpu=0.001
+power=24389 distinct=1205 cpu=0.001
+b=29 length=5 end cpu=0.002
+power=29 distinct=27 cpu=0.001
+power=841 distinct=239 cpu=0.001
+power=24389 distinct=1205 cpu=0.001
+b=29 length=6 end cpu=0.002
+power=29 distinct=27 cpu=0.001
+power=841 distinct=239 cpu=0.001
+power=24389 distinct=1205 cpu=0.001
+power=707281 distinct=4323 cpu=0.002
+b=29 length=7 end cpu=0.007
+power=29 distinct=27 cpu=0.002
+power=841 distinct=239 cpu=0.002
+power=24389 distinct=1205 cpu=0.002
+power=707281 distinct=4323 cpu=0.003
+b=29 length=8 end cpu=0.011
+power=29 distinct=27 cpu=0.001
+power=841 distinct=239 cpu=0.001
+power=24389 distinct=1205 cpu=0.002
+power=707281 distinct=4323 cpu=0.002
+power=20511149 distinct=12288 cpu=0.004
+b=29 length=9 end cpu=0.011
+power=30 distinct=28 cpu=0.001
+b=30 length=2 end cpu=0.001
+power=30 distinct=28 cpu=0.001
+power=900 distinct=266 cpu=0.001
+b=30 length=3 end cpu=0.001
+power=30 distinct=28 cpu=0.001
+power=900 distinct=266 cpu=0.001
+b=30 length=4 end cpu=0.001
+power=30 distinct=28 cpu=0.001
+power=900 distinct=266 cpu=0.001
+power=27000 distinct=1455 cpu=0.001
+b=30 length=5 end cpu=0.002
+power=30 distinct=28 cpu=0.001
+power=900 distinct=266 cpu=0.001
+power=27000 distinct=1455 cpu=0.001
+b=30 length=6 end cpu=0.002
+power=30 distinct=28 cpu=0.001
+power=900 distinct=266 cpu=0.001
+power=27000 distinct=1455 cpu=0.001
+power=810000 distinct=5662 cpu=0.002
+b=30 length=7 end cpu=0.008
+power=30 distinct=28 cpu=0.001
+power=900 distinct=266 cpu=0.001
+power=27000 distinct=1455 cpu=0.002
+power=810000 distinct=5662 cpu=0.002
+b=30 length=8 end cpu=0.010
+power=30 distinct=28 cpu=0.001
+power=900 distinct=266 cpu=0.001
+power=27000 distinct=1455 cpu=0.002
+power=810000 distinct=5662 cpu=0.002
+power=24300000 distinct=17344 cpu=0.005
+b=30 length=9 end cpu=0.015
+power=31 distinct=29 cpu=0.002
+b=31 length=2 end cpu=0.002
+power=31 distinct=29 cpu=0.001
+power=961 distinct=278 cpu=0.001
+b=31 length=3 end cpu=0.001
+power=31 distinct=29 cpu=0.001
+power=961 distinct=278 cpu=0.001
+b=31 length=4 end cpu=0.001
+power=31 distinct=29 cpu=0.001
+power=961 distinct=278 cpu=0.001
+power=29791 distinct=1517 cpu=0.001
+b=31 length=5 end cpu=0.002
+power=31 distinct=29 cpu=0.001
+power=961 distinct=278 cpu=0.001
+power=29791 distinct=1517 cpu=0.001
+b=31 length=6 end cpu=0.002
+power=31 distinct=29 cpu=0.001
+power=961 distinct=278 cpu=0.001
+power=29791 distinct=1517 cpu=0.001
+power=923521 distinct=5863 cpu=0.002
+b=31 length=7 end cpu=0.009
+power=31 distinct=29 cpu=0.001
+power=961 distinct=278 cpu=0.001
+power=29791 distinct=1517 cpu=0.002
+power=923521 distinct=5863 cpu=0.002
+b=31 length=8 end cpu=0.010
+power=31 distinct=29 cpu=0.001
+power=961 distinct=278 cpu=0.002
+power=29791 distinct=1517 cpu=0.002
+power=923521 distinct=5863 cpu=0.002
+power=28629151 distinct=17817 cpu=0.005
+b=31 length=9 end cpu=0.016
+power=32 distinct=30 cpu=0.002
+b=32 length=2 end cpu=0.002
+power=32 distinct=30 cpu=0.001
+power=1024 distinct=307 cpu=0.001
+b=32 length=3 end cpu=0.001
+power=32 distinct=30 cpu=0.001
+power=1024 distinct=307 cpu=0.001
+b=32 length=4 end cpu=0.001
+power=32 distinct=30 cpu=0.001
+power=1024 distinct=307 cpu=0.001
+power=32768 distinct=1806 cpu=0.001
+b=32 length=5 end cpu=0.002
+power=32 distinct=30 cpu=0.001
+power=1024 distinct=307 cpu=0.001
+power=32768 distinct=1806 cpu=0.001
+b=32 length=6 end cpu=0.002
+power=32 distinct=30 cpu=0.001
+power=1024 distinct=307 cpu=0.001
+power=32768 distinct=1806 cpu=0.001
+power=1048576 distinct=7523 cpu=0.002
+b=32 length=7 end cpu=0.011
+power=32 distinct=30 cpu=0.002
+power=1024 distinct=307 cpu=0.002
+power=32768 distinct=1806 cpu=0.002
+power=1048576 distinct=7523 cpu=0.003
+b=32 length=8 end cpu=0.015
+power=32 distinct=30 cpu=0.001
+power=1024 distinct=307 cpu=0.001
+power=32768 distinct=1806 cpu=0.002
+power=1048576 distinct=7523 cpu=0.003
+power=33554432 distinct=24527 cpu=0.006
+b=32 length=9 end cpu=0.020
+power=33 distinct=31 cpu=0.002
+b=33 length=2 end cpu=0.002
+power=33 distinct=31 cpu=0.001
+power=1089 distinct=321 cpu=0.002
+b=33 length=3 end cpu=0.002
+power=33 distinct=31 cpu=0.001
+power=1089 distinct=321 cpu=0.001
+b=33 length=4 end cpu=0.001
+power=33 distinct=31 cpu=0.001
+power=1089 distinct=321 cpu=0.001
+power=35937 distinct=1901 cpu=0.001
+b=33 length=5 end cpu=0.002
+power=33 distinct=31 cpu=0.001
+power=1089 distinct=321 cpu=0.001
+power=35937 distinct=1901 cpu=0.001
+b=33 length=6 end cpu=0.003
+power=33 distinct=31 cpu=0.001
+power=1089 distinct=321 cpu=0.001
+power=35937 distinct=1901 cpu=0.001
+power=1185921 distinct=7949 cpu=0.002
+b=33 length=7 end cpu=0.010
+power=33 distinct=31 cpu=0.001
+power=1089 distinct=321 cpu=0.001
+power=35937 distinct=1901 cpu=0.002
+power=1185921 distinct=7949 cpu=0.003
+b=33 length=8 end cpu=0.012
+power=33 distinct=31 cpu=0.001
+power=1089 distinct=321 cpu=0.002
+power=35937 distinct=1901 cpu=0.002
+power=1185921 distinct=7949 cpu=0.003
+power=39135393 distinct=25992 cpu=0.007
+b=33 length=9 end cpu=0.020
+power=34 distinct=32 cpu=0.001
+b=34 length=2 end cpu=0.001
+power=34 distinct=32 cpu=0.001
+power=1156 distinct=338 cpu=0.001
+b=34 length=3 end cpu=0.001
+power=34 distinct=32 cpu=0.001
+power=1156 distinct=338 cpu=0.001
+b=34 length=4 end cpu=0.001
+power=34 distinct=32 cpu=0.001
+power=1156 distinct=338 cpu=0.001
+power=39304 distinct=2036 cpu=0.001
+b=34 length=5 end cpu=0.003
+power=34 distinct=32 cpu=0.001
+power=1156 distinct=338 cpu=0.001
+power=39304 distinct=2036 cpu=0.002
+b=34 length=6 end cpu=0.003
+power=34 distinct=32 cpu=0.001
+power=1156 distinct=338 cpu=0.001
+power=39304 distinct=2036 cpu=0.001
+power=1336336 distinct=8650 cpu=0.003
+b=34 length=7 end cpu=0.010
+power=34 distinct=32 cpu=0.001
+power=1156 distinct=338 cpu=0.001
+power=39304 distinct=2036 cpu=0.002
+power=1336336 distinct=8650 cpu=0.003
+b=34 length=8 end cpu=0.013
+power=34 distinct=32 cpu=0.001
+power=1156 distinct=338 cpu=0.001
+power=39304 distinct=2036 cpu=0.002
+power=1336336 distinct=8650 cpu=0.003
+power=45435424 distinct=28739 cpu=0.007
+b=34 length=9 end cpu=0.022
+power=35 distinct=33 cpu=0.002
+b=35 length=2 end cpu=0.002
+power=35 distinct=33 cpu=0.002
+power=1225 distinct=355 cpu=0.002
+b=35 length=3 end cpu=0.002
+power=35 distinct=33 cpu=0.001
+power=1225 distinct=355 cpu=0.001
+b=35 length=4 end cpu=0.001
+power=35 distinct=33 cpu=0.001
+power=1225 distinct=355 cpu=0.001
+power=42875 distinct=2171 cpu=0.001
+b=35 length=5 end cpu=0.003
+power=35 distinct=33 cpu=0.001
+power=1225 distinct=355 cpu=0.001
+power=42875 distinct=2171 cpu=0.002
+b=35 length=6 end cpu=0.003
+power=35 distinct=33 cpu=0.001
+power=1225 distinct=355 cpu=0.001
+power=42875 distinct=2171 cpu=0.002
+power=1500625 distinct=9346 cpu=0.003
+b=35 length=7 end cpu=0.011
+power=35 distinct=33 cpu=0.002
+power=1225 distinct=355 cpu=0.002
+power=42875 distinct=2171 cpu=0.002
+power=1500625 distinct=9346 cpu=0.003
+b=35 length=8 end cpu=0.017
+power=35 distinct=33 cpu=0.002
+power=1225 distinct=355 cpu=0.002
+power=42875 distinct=2171 cpu=0.002
+power=1500625 distinct=9346 cpu=0.003
+power=52521875 distinct=31493 cpu=0.008
+b=35 length=9 end cpu=0.026
+power=36 distinct=34 cpu=0.002
+b=36 length=2 end cpu=0.002
+power=36 distinct=34 cpu=0.001
+power=1296 distinct=374 cpu=0.001
+b=36 length=3 end cpu=0.001
+power=36 distinct=34 cpu=0.001
+power=1296 distinct=374 cpu=0.001
+b=36 length=4 end cpu=0.001
+power=36 distinct=34 cpu=0.001
+power=1296 distinct=374 cpu=0.001
+power=46656 distinct=2336 cpu=0.001
+b=36 length=5 end cpu=0.003
+power=36 distinct=34 cpu=0.001
+power=1296 distinct=374 cpu=0.001
+power=46656 distinct=2336 cpu=0.002
+b=36 length=6 end cpu=0.003
+power=36 distinct=34 cpu=0.001
+power=1296 distinct=374 cpu=0.001
+power=46656 distinct=2336 cpu=0.002
+power=1679616 distinct=10239 cpu=0.003
+b=36 length=7 end cpu=0.014
+power=36 distinct=34 cpu=0.001
+power=1296 distinct=374 cpu=0.002
+power=46656 distinct=2336 cpu=0.002
+power=1679616 distinct=10239 cpu=0.003
+b=36 length=8 end cpu=0.016
+power=36 distinct=34 cpu=0.001
+power=1296 distinct=374 cpu=0.002
+power=46656 distinct=2336 cpu=0.002
+power=1679616 distinct=10239 cpu=0.003
+power=60466176 distinct=35105 cpu=0.008
+b=36 length=9 end cpu=0.028
+power=37 distinct=35 cpu=0.001
+b=37 length=2 end cpu=0.001
+power=37 distinct=35 cpu=0.001
+power=1369 distinct=387 cpu=0.001
+b=37 length=3 end cpu=0.001
+power=37 distinct=35 cpu=0.001
+power=1369 distinct=387 cpu=0.001
+b=37 length=4 end cpu=0.001
+power=37 distinct=35 cpu=0.001
+power=1369 distinct=387 cpu=0.001
+power=50653 distinct=2408 cpu=0.002
+b=37 length=5 end cpu=0.003
+power=37 distinct=35 cpu=0.001
+power=1369 distinct=387 cpu=0.001
+power=50653 distinct=2408 cpu=0.001
+b=37 length=6 end cpu=0.003
+power=37 distinct=35 cpu=0.001
+power=1369 distinct=387 cpu=0.001
+power=50653 distinct=2408 cpu=0.001
+power=1874161 distinct=10502 cpu=0.003
+b=37 length=7 end cpu=0.013
+power=37 distinct=35 cpu=0.001
+power=1369 distinct=387 cpu=0.001
+power=50653 distinct=2408 cpu=0.002
+power=1874161 distinct=10502 cpu=0.003
+b=37 length=8 end cpu=0.017
+power=37 distinct=35 cpu=0.001
+power=1369 distinct=387 cpu=0.002
+power=50653 distinct=2408 cpu=0.002
+power=1874161 distinct=10502 cpu=0.003
+power=69343957 distinct=35750 cpu=0.009
+b=37 length=9 end cpu=0.029
+power=38 distinct=36 cpu=0.001
+b=38 length=2 end cpu=0.002
+power=38 distinct=36 cpu=0.002
+power=1444 distinct=422 cpu=0.002
+b=38 length=3 end cpu=0.002
+power=38 distinct=36 cpu=0.001
+power=1444 distinct=422 cpu=0.002
+b=38 length=4 end cpu=0.002
+power=38 distinct=36 cpu=0.001
+power=1444 distinct=422 cpu=0.001
+power=54872 distinct=2812 cpu=0.002
+b=38 length=5 end cpu=0.003
+power=38 distinct=36 cpu=0.001
+power=1444 distinct=422 cpu=0.001
+power=54872 distinct=2812 cpu=0.002
+b=38 length=6 end cpu=0.004
+power=38 distinct=36 cpu=0.001
+power=1444 distinct=422 cpu=0.001
+power=54872 distinct=2812 cpu=0.002
+power=2085136 distinct=13125 cpu=0.003
+b=38 length=7 end cpu=0.015
+power=38 distinct=36 cpu=0.001
+power=1444 distinct=422 cpu=0.001
+power=54872 distinct=2812 cpu=0.002
+power=2085136 distinct=13125 cpu=0.003
+b=38 length=8 end cpu=0.019
+power=38 distinct=36 cpu=0.002
+power=1444 distinct=422 cpu=0.002
+power=54872 distinct=2812 cpu=0.002
+power=2085136 distinct=13125 cpu=0.004
+power=79235168 distinct=47708 cpu=0.011
+b=38 length=9 end cpu=0.036

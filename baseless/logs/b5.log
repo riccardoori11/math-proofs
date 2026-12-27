@@ -1,0 +1,18 @@
+M0=39 build=0.00
+CAND b=5 d=1 digits=1
+DONE b=5 d=1 t=1 nodes=0 lookups=0 cpu=0.00
+CAND b=5 d=2 digits=2,2
+DONE b=5 d=2 t=2 nodes=0 lookups=0 cpu=0.00
+CAND b=5 d=3 digits=2,2,4
+DONE b=5 d=3 t=3 nodes=0 lookups=0 cpu=0.00
+DONE b=5 d=4 t=4 nodes=0 lookups=0 cpu=0.00
+DONE b=5 d=5 t=5 nodes=0 lookups=0 cpu=0.00
+DONE b=5 d=6 t=6 nodes=0 lookups=0 cpu=0.00
+DONE b=5 d=7 t=7 nodes=0 lookups=0 cpu=0.00
+DONE b=5 d=8 t=8 nodes=0 lookups=0 cpu=0.01
+DONE b=5 d=9 t=9 nodes=0 lookups=0 cpu=0.05
+DONE b=5 d=10 t=10 nodes=0 lookups=0 cpu=0.25
+DONE b=5 d=11 t=11 nodes=0 lookups=0 cpu=1.07
+DONE b=5 d=12 t=11 nodes=1 lookups=0 cpu=1.07
+DONE b=5 d=13 t=11 nodes=1 lookups=0 cpu=1.07
+END b=5 dmax=13 nodes=2 lookups=0 hits=3 sprunes=0 cpu=1.07

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>One tail, six orders · OEIS A334916</title>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#142d3a,#e2f0f3);--sub:light-dark(#475c68,#b3c9cf);
+--paper:light-dark(#fcfbf7,#10212b);--bg:light-dark(#fff,#152f3a);
+--teal:light-dark(#006a5f,#62d9c0);--rust:light-dark(#a63819,#ffad8e);
+--rule:color-mix(in srgb,var(--ink) 19%,transparent);--wash:color-mix(in srgb,var(--teal) 9%,var(--bg))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{width:min(920px,94%);margin:0 auto;padding:24px 0}
+header,footer,.split{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+header{color:var(--teal);font-weight:700;font-size:.75rem;letter-spacing:.13em;border-bottom:2px solid currentColor;padding-bottom:10px}
+h1,h2{font-family:Georgia,serif;line-height:1.13;margin:0}
+h1{font-size:clamp(2rem,4.7vw,3rem);margin:.55em 0 .18em}
+h2{font-size:clamp(1.25rem,3vw,1.63rem)}
+p{margin:0 0 .9rem}p,footer{color:var(--sub)}
+fieldset{padding:0;margin:20px 0;border:0;min-width:0}legend{padding:0 0 9px;font-weight:650;font-size:.87rem}
+.choices{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+label{display:flex;min-height:44px;align-items:center;justify-content:center;gap:6px;border-radius:6px;border:1px solid var(--rule);background:var(--bg);font-size:.91rem;white-space:nowrap;cursor:pointer}
+input{accent-color:var(--teal);margin:0}
+label:has(input:checked){color:var(--teal);border-color:var(--teal);background:var(--wash);font-weight:bold}
+label:has(input:focus-visible){outline:2px solid;outline-offset:2px}
+figure{margin:0;display:none;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:clamp(14px,3vw,28px)}
+figure,.choices{font-variant-numeric:tabular-nums}
+.split{align-items:center}
+.result{font-size:.9rem;font-weight:700}
+.pass{color:var(--teal)}.fail{color:var(--rust)}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px;font-size:.92rem;color:var(--sub)}
+.read b{color:var(--ink);font-weight:650}
+table{width:100%;border-collapse:collapse;font-size:.98rem;margin:.9rem 0 1.4rem}
+td,th{padding:6px 4px;text-align:right;border-bottom:1px solid var(--rule)}
+th{font-weight:600}th:first-child{text-align:left;padding-left:0}thead{color:var(--sub);font-size:.86rem}
+tr td:last-child{font-weight:700;color:var(--ink)}
+h3{margin:0;font-size:1rem}
+.test{display:grid;grid-template-columns:19% minmax(0,1.3fr) minmax(0,1fr) 12%;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--rule);font-size:.91rem}
+.test.head{color:var(--sub);font-size:.8rem;border-top:0;padding:7px 0}
+.test span:last-child{text-align:right;font-weight:650}
+.explain{color:var(--sub);font-size:.9rem;margin:5px 0}
+.chart{position:relative;height:5px;border-radius:3px;background:var(--rule)}
+.band,.dot{display:block;position:absolute}
+.band{height:5px;background:color-mix(in srgb,var(--teal) 55%,var(--bg));border-radius:3px}
+.dot{width:12px;height:12px;border-radius:50%;background:currentColor;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px var(--bg)}
+.skip{color:var(--sub)}
+figcaption{font-size:.94rem;margin-top:10px;font-weight:550}
+footer{font-size:.82rem;margin-top:16px}
+@media (max-width:845px){.choices{grid-template-columns:repeat(3,1fr)}
+.test{grid-template-columns:1fr 2fr 24%}.test .chart,.test .barname{display:none}}
+@media (max-width:610px){main{width:94%;padding-top:14px}.choices{grid-template-columns:repeat(2,1fr)}
+.read{grid-template-columns:1fr;gap:3px;font-size:.83rem}header{font-size:.67rem}
+table,thead{font-size:clamp(.71rem,2.85vw,.91rem)}td,th{padding:7px 2px}
+.test{grid-template-columns:1fr auto;gap:2px}.test.head{display:none}
+.test .range{grid-row:2;grid-column:1 / -1;font-size:.83rem}
+.test span:last-child{grid-row:1;grid-column:2}.test span:first-child:before{content:'Prefix  ';color:var(--sub)}}
+@media print{body{background:Canvas}main{padding-top:0}fieldset{display:none}figure{margin-top:22px}}
+main:has(#pick0:checked) .option0{display:block}
+main:has(#pick1:checked) .option1{display:block}
+main:has(#pick2:checked) .option2{display:block}
+main:has(#pick3:checked) .option3{display:block}
+main:has(#pick4:checked) .option4{display:block}
+main:has(#pick5:checked) .option5{display:block}
+@supports not selector(main:has(input)){figure{display:block;margin-top:15px}fieldset{display:none}}
+</style></head>
+<body><main><header><span>A334916 &nbsp; / &nbsp; WORKED EXAMPLE</span><span>BASE 38</span></header>
+<h1>One tail, six orders</h1>
+<p>Keep 5 first. The other three digits always have product 5,440. Changing their order changes both readings. Start each reading at zero.</p>
+<fieldset><legend>Order of the remaining digits</legend><div class="choices"><label><input id="pick0" type="radio" name="tail" checked>34 → 20 → 8</label>
+<label><input id="pick1" type="radio" name="tail" >34 → 8 → 20</label>
+<label><input id="pick2" type="radio" name="tail" >20 → 34 → 8</label>
+<label><input id="pick3" type="radio" name="tail" >20 → 8 → 34</label>
+<label><input id="pick4" type="radio" name="tail" >8 → 34 → 20</label>
+<label><input id="pick5" type="radio" name="tail" >8 → 20 → 34</label>
+</div></fieldset>
+<section aria-label="Selected order" aria-live="polite"><figure class="option0" aria-label="Digits 5 → 34 → 20 → 8">
+    <div class="split"><h2>5 → 34 → 20 → 8</h2><span class="result pass">Equal at 324,224</span></div>
+    <div class="read"><span><b>Position</b> &nbsp; Multiply by 38, then add the digit.</span><span><b>Fold</b> &nbsp; Add the digit, then multiply by it.</span></div>
+    <table aria-label="Both readings start at zero"><thead><tr><th>Next digit</th><th>5</th><th>34</th><th>20</th><th>8</th></tr></thead>
+    <tbody><tr><th>Position</th><td>5</td><td>224</td><td>8,532</td><td>324,224</td></tr><tr><th>Fold</th><td>25</td><td>2,006</td><td>40,520</td><td>324,224</td></tr></tbody></table>
+    <h3>Can the remaining digits still work?</h3>
+    <p class="explain">With <i>m</i> digits left and their product <i>P</i>, multiply the position by 38<sup><i>m</i></sup>. That value must lie strictly between fold × <i>P</i> and (fold + 37) × <i>P</i>.</p>
+    <div class="test head"><span>Prefix</span><span>Required value in bold</span><span class="barname">Allowed interval</span><span>Test</span></div>
+    <div class="test"><span>5</span><span class="range">136,000 &lt; <b>274,360</b> &lt; 337,280</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:65.74%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 34</span><span class="range">320,960 &lt; <b>323,456</b> &lt; 326,880</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:43.42%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 34 → 20</span><span class="range">324,160 &lt; <b>324,216</b> &lt; 324,456</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:23.89%"></i></span><span class="pass">Inside</span></div>
+    <figcaption class="pass">All three prefixes pass. On the final digit, the two readings agree exactly.</figcaption></figure>
+<figure class="option1" aria-label="Digits 5 → 34 → 8 → 20">
+    <div class="split"><h2>5 → 34 → 8 → 20</h2><span class="result fail">Ruled out at digit 3</span></div>
+    <div class="read"><span><b>Position</b> &nbsp; Multiply by 38, then add the digit.</span><span><b>Fold</b> &nbsp; Add the digit, then multiply by it.</span></div>
+    <table aria-label="Both readings start at zero"><thead><tr><th>Next digit</th><th>5</th><th>34</th><th>8</th><th>20</th></tr></thead>
+    <tbody><tr><th>Position</th><td>5</td><td>224</td><td>8,520</td><td>323,780</td></tr><tr><th>Fold</th><td>25</td><td>2,006</td><td>16,112</td><td>322,640</td></tr></tbody></table>
+    <h3>Can the remaining digits still work?</h3>
+    <p class="explain">With <i>m</i> digits left and their product <i>P</i>, multiply the position by 38<sup><i>m</i></sup>. That value must lie strictly between fold × <i>P</i> and (fold + 37) × <i>P</i>.</p>
+    <div class="test head"><span>Prefix</span><span>Required value in bold</span><span class="barname">Allowed interval</span><span>Test</span></div>
+    <div class="test"><span>5</span><span class="range">136,000 &lt; <b>274,360</b> &lt; 337,280</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:65.74%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 34</span><span class="range">320,960 &lt; <b>323,456</b> &lt; 326,880</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:43.42%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 34 → 8</span><span class="range"><b>323,760</b> &gt; 322,980</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:40.89%"></i>
+        <i class="dot fail" style="left:92.00%"></i></span><span class="fail">Outside</span></div>
+    <figcaption class="fail">The first two digits pass. Taking 8 next puts the required value above the upper limit.</figcaption></figure>
+<figure class="option2" aria-label="Digits 5 → 20 → 34 → 8">
+    <div class="split"><h2>5 → 20 → 34 → 8</h2><span class="result fail">Ruled out at digit 2</span></div>
+    <div class="read"><span><b>Position</b> &nbsp; Multiply by 38, then add the digit.</span><span><b>Fold</b> &nbsp; Add the digit, then multiply by it.</span></div>
+    <table aria-label="Both readings start at zero"><thead><tr><th>Next digit</th><th>5</th><th>20</th><th>34</th><th>8</th></tr></thead>
+    <tbody><tr><th>Position</th><td>5</td><td>210</td><td>8,014</td><td>304,540</td></tr><tr><th>Fold</th><td>25</td><td>900</td><td>31,756</td><td>254,112</td></tr></tbody></table>
+    <h3>Can the remaining digits still work?</h3>
+    <p class="explain">With <i>m</i> digits left and their product <i>P</i>, multiply the position by 38<sup><i>m</i></sup>. That value must lie strictly between fold × <i>P</i> and (fold + 37) × <i>P</i>.</p>
+    <div class="test head"><span>Prefix</span><span>Required value in bold</span><span class="barname">Allowed interval</span><span>Test</span></div>
+    <div class="test"><span>5</span><span class="range">136,000 &lt; <b>274,360</b> &lt; 337,280</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:65.74%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 20</span><span class="range"><b>303,240</b> &gt; 254,864</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:14.47%"></i>
+        <i class="dot fail" style="left:92.00%"></i></span><span class="fail">Outside</span></div><div class="test skip"><span>5 → 20 → 34</span><span class="range">Earlier prefix ruled out</span><span class="barname"></span><span>Skipped</span></div>
+    <figcaption class="fail">The prefix 5 → 20 already fails. Neither ordering of the last two digits can work.</figcaption></figure>
+<figure class="option3" aria-label="Digits 5 → 20 → 8 → 34">
+    <div class="split"><h2>5 → 20 → 8 → 34</h2><span class="result fail">Ruled out at digit 2</span></div>
+    <div class="read"><span><b>Position</b> &nbsp; Multiply by 38, then add the digit.</span><span><b>Fold</b> &nbsp; Add the digit, then multiply by it.</span></div>
+    <table aria-label="Both readings start at zero"><thead><tr><th>Next digit</th><th>5</th><th>20</th><th>8</th><th>34</th></tr></thead>
+    <tbody><tr><th>Position</th><td>5</td><td>210</td><td>7,988</td><td>303,578</td></tr><tr><th>Fold</th><td>25</td><td>900</td><td>7,264</td><td>248,132</td></tr></tbody></table>
+    <h3>Can the remaining digits still work?</h3>
+    <p class="explain">With <i>m</i> digits left and their product <i>P</i>, multiply the position by 38<sup><i>m</i></sup>. That value must lie strictly between fold × <i>P</i> and (fold + 37) × <i>P</i>.</p>
+    <div class="test head"><span>Prefix</span><span>Required value in bold</span><span class="barname">Allowed interval</span><span>Test</span></div>
+    <div class="test"><span>5</span><span class="range">136,000 &lt; <b>274,360</b> &lt; 337,280</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:65.74%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 20</span><span class="range"><b>303,240</b> &gt; 254,864</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:14.47%"></i>
+        <i class="dot fail" style="left:92.00%"></i></span><span class="fail">Outside</span></div><div class="test skip"><span>5 → 20 → 8</span><span class="range">Earlier prefix ruled out</span><span class="barname"></span><span>Skipped</span></div>
+    <figcaption class="fail">The prefix 5 → 20 already fails. Neither ordering of the last two digits can work.</figcaption></figure>
+<figure class="option4" aria-label="Digits 5 → 8 → 34 → 20">
+    <div class="split"><h2>5 → 8 → 34 → 20</h2><span class="result fail">Ruled out at digit 2</span></div>
+    <div class="read"><span><b>Position</b> &nbsp; Multiply by 38, then add the digit.</span><span><b>Fold</b> &nbsp; Add the digit, then multiply by it.</span></div>
+    <table aria-label="Both readings start at zero"><thead><tr><th>Next digit</th><th>5</th><th>8</th><th>34</th><th>20</th></tr></thead>
+    <tbody><tr><th>Position</th><td>5</td><td>198</td><td>7,558</td><td>287,224</td></tr><tr><th>Fold</th><td>25</td><td>264</td><td>10,132</td><td>203,040</td></tr></tbody></table>
+    <h3>Can the remaining digits still work?</h3>
+    <p class="explain">With <i>m</i> digits left and their product <i>P</i>, multiply the position by 38<sup><i>m</i></sup>. That value must lie strictly between fold × <i>P</i> and (fold + 37) × <i>P</i>.</p>
+    <div class="test head"><span>Prefix</span><span>Required value in bold</span><span class="barname">Allowed interval</span><span>Test</span></div>
+    <div class="test"><span>5</span><span class="range">136,000 &lt; <b>274,360</b> &lt; 337,280</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:65.74%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 8</span><span class="range"><b>285,912</b> &gt; 204,680</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:19.86%"></i>
+        <i class="dot fail" style="left:92.00%"></i></span><span class="fail">Outside</span></div><div class="test skip"><span>5 → 8 → 34</span><span class="range">Earlier prefix ruled out</span><span class="barname"></span><span>Skipped</span></div>
+    <figcaption class="fail">The prefix 5 → 8 already fails. Neither ordering of the last two digits can work.</figcaption></figure>
+<figure class="option5" aria-label="Digits 5 → 8 → 20 → 34">
+    <div class="split"><h2>5 → 8 → 20 → 34</h2><span class="result fail">Ruled out at digit 2</span></div>
+    <div class="read"><span><b>Position</b> &nbsp; Multiply by 38, then add the digit.</span><span><b>Fold</b> &nbsp; Add the digit, then multiply by it.</span></div>
+    <table aria-label="Both readings start at zero"><thead><tr><th>Next digit</th><th>5</th><th>8</th><th>20</th><th>34</th></tr></thead>
+    <tbody><tr><th>Position</th><td>5</td><td>198</td><td>7,544</td><td>286,706</td></tr><tr><th>Fold</th><td>25</td><td>264</td><td>5,680</td><td>194,276</td></tr></tbody></table>
+    <h3>Can the remaining digits still work?</h3>
+    <p class="explain">With <i>m</i> digits left and their product <i>P</i>, multiply the position by 38<sup><i>m</i></sup>. That value must lie strictly between fold × <i>P</i> and (fold + 37) × <i>P</i>.</p>
+    <div class="test head"><span>Prefix</span><span>Required value in bold</span><span class="barname">Allowed interval</span><span>Test</span></div>
+    <div class="test"><span>5</span><span class="range">136,000 &lt; <b>274,360</b> &lt; 337,280</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:84.00%"></i>
+        <i class="dot pass" style="left:65.74%"></i></span><span class="pass">Inside</span></div><div class="test"><span>5 → 8</span><span class="range"><b>285,912</b> &gt; 204,680</span>
+        <span class="chart" aria-hidden="true"><i class="band" style="left:8.00%;width:19.86%"></i>
+        <i class="dot fail" style="left:92.00%"></i></span><span class="fail">Outside</span></div><div class="test skip"><span>5 → 8 → 20</span><span class="range">Earlier prefix ruled out</span><span class="barname"></span><span>Skipped</span></div>
+    <figcaption class="fail">The prefix 5 → 8 already fails. Neither ordering of the last two digits can work.</figcaption></figure></section>
+<footer><span>This example covers one multiset and one leading digit. The full proof checks every eligible tail.</span><span>27 December 2026</span></footer>
+</main></body></html>

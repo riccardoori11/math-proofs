@@ -1,0 +1,2 @@
+b=17 dmax=92 T=5 wall=10.4s count=2 sols=[721, 12384] | END b=17 dmax=92 nodes=5010434 lookups=36158 hits=3 sprunes=4719551 cpu=1.59
+b=18 dmax=100 T=5 wall=235.7s count=2 sols=[25215, 819708] | END b=18 dmax=100 nodes=840530772 lookups=63528 hits=3 sprunes=780168271 cpu=219.22

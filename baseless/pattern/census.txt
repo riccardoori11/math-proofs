@@ -1,0 +1,1 @@
+half sizes 5187484 5207157; strict 10215693486; with boundary 10215693491

@@ -1,0 +1,5 @@
+Terminated                 timeout 1200 lake env lean $S/kern.lean
+
+real	3m2.876s
+user	0m0.586s
+sys	0m0.250s

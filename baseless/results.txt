@@ -1,0 +1,17 @@
+b=4 dmax=9 T=14 wall=0.0s count=3 sols=[6, 27, 46] | END b=4 dmax=9 nodes=0 lookups=0 hits=4 sprunes=0 cpu=0.00
+b=5 dmax=13 T=11 wall=1.1s count=2 sols=[12, 64] | END b=5 dmax=13 nodes=2 lookups=0 hits=3 sprunes=0 cpu=1.07
+b=6 dmax=18 T=9 wall=0.5s count=1 sols=[160] | END b=6 dmax=18 nodes=12 lookups=3 hits=2 sprunes=0 cpu=0.47
+b=7 dmax=24 T=8 wall=0.4s count=2 sols=[324, 928] | END b=7 dmax=24 nodes=52 lookups=15 hits=3 sprunes=3 cpu=0.37
+b=8 dmax=30 T=8 wall=1.8s count=2 sols=[405, 11645] | END b=8 dmax=30 nodes=129 lookups=50 hits=3 sprunes=30 cpu=1.49
+b=9 dmax=36 T=7 wall=0.9s count=6 sols=[12, 21, 196, 2075, 2172, 29869] | END b=9 dmax=36 nodes=419 lookups=175 hits=7 sprunes=240 cpu=0.48
+b=10 dmax=42 T=7 wall=1.6s count=1 sols=[8385] | END b=10 dmax=42 nodes=943 lookups=396 hits=2 sprunes=849 cpu=0.93
+b=11 dmax=49 T=6 wall=1.1s count=4 sols=[36, 405, 1257, 11225] | END b=11 dmax=49 nodes=2476 lookups=1204 hits=5 sprunes=2758 cpu=0.20
+b=12 dmax=56 T=6 wall=4.2s count=4 sols=[189, 2673, 9738, 1677823] | END b=12 dmax=56 nodes=4836 lookups=2380 hits=5 sprunes=7279 cpu=0.36
+b=13 dmax=63 T=6 wall=4.1s count=2 sols=[784, 1484] | END b=13 dmax=63 nodes=8267 lookups=4049 hits=3 sprunes=15013 cpu=0.60
+b=14 dmax=70 T=6 wall=5.7s count=6 sols=[32, 261, 339, 679, 705, 1813] | END b=14 dmax=70 nodes=15324 lookups=7689 hits=7 sprunes=33836 cpu=0.92
+b=15 dmax=77 T=5 wall=5.4s count=7 sols=[1656, 7872, 226061, 340300, 386528, 8989990, 488982340] | END b=15 dmax=77 nodes=29263 lookups=14595 hits=8 sprunes=78000 cpu=0.20
+b=16 dmax=84 T=5 wall=5.1s count=6 sols=[20, 52, 845, 1204, 1491, 6253] | END b=16 dmax=84 nodes=49776 lookups=25172 hits=7 sprunes=146904 cpu=0.17
+b=17 dmax=92 T=5 wall=6.3s count=2 sols=[721, 12384] | END b=17 dmax=92 nodes=73623 lookups=36158 hits=3 sprunes=252825 cpu=0.20
+b=18 dmax=100 T=5 wall=7.4s count=2 sols=[25215, 819708] | END b=18 dmax=100 nodes=129535 lookups=63528 hits=3 sprunes=481024 cpu=0.63
+b=19 dmax=107 T=5 wall=13.0s count=5 sols=[80, 117, 1536, 47089, 252840] | END b=19 dmax=107 nodes=255369 lookups=89811 hits=6 sprunes=1091306 cpu=4.54
+b=20 dmax=115 T=5 wall=308.4s count=4 sols=[45, 1026, 2245, 29030] | END b=20 dmax=115 nodes=34358809 lookups=165213 hits=5 sprunes=67722034 cpu=299.93

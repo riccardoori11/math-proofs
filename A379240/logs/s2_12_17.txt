@@ -1,0 +1,44 @@
+# progress {'Ms': 22000, 'sol': 1, 'tpos': 1, 'twin': 0, 'den_ok': 0} 0s
+tpos 243.2264 k=1 sq=True unt=True intpart_off=243 Ms={2: 3, 3: 12} alpha=3539815 beta=3542933 A=[5] B=[] den={1559: 1}
+# progress {'Ms': 92000, 'sol': 39, 'tpos': 38, 'twin': 0, 'den_ok': 1} 4s
+# progress {'Ms': 94000, 'sol': 75, 'tpos': 72, 'twin': 0, 'den_ok': 1} 4s
+# progress {'Ms': 102000, 'sol': 113, 'tpos': 109, 'twin': 0, 'den_ok': 1} 5s
+# progress {'Ms': 108000, 'sol': 113, 'tpos': 109, 'twin': 0, 'den_ok': 1} 5s
+# progress {'Ms': 112000, 'sol': 133, 'tpos': 128, 'twin': 0, 'den_ok': 1} 6s
+# progress {'Ms': 114000, 'sol': 165, 'tpos': 158, 'twin': 0, 'den_ok': 1} 6s
+tpos 111.9091 k=1 sq=True unt=True intpart_off=111 Ms={2: 5, 5: 5, 7: 2} alpha=149811 beta=149965 A=[3] B=[5] den={11: 1}
+# progress {'Ms': 122000, 'sol': 199, 'tpos': 191, 'twin': 0, 'den_ok': 2} 7s
+# progress {'Ms': 126000, 'sol': 199, 'tpos': 191, 'twin': 0, 'den_ok': 2} 7s
+# progress {'Ms': 128000, 'sol': 199, 'tpos': 191, 'twin': 0, 'den_ok': 2} 7s
+tpos 219.6812 k=1 sq=True unt=True intpart_off=219 Ms={2: 5, 3: 12} alpha=4720795 beta=4723913 A=[5] B=[] den={1559: 1}
+tpos 378.1687 k=1 sq=True unt=True intpart_off=378 Ms={2: 6, 3: 9} alpha=6295435 beta=6298553 A=[5] B=[] den={1559: 1}
+tpos 683.5773 k=1 sq=True unt=True intpart_off=683 Ms={2: 8, 3: 9} alpha=8394955 beta=8398073 A=[5] B=[] den={1559: 1}
+tpos 4.1000 k=2 sq=True unt=False bad Ms={2: 10} alpha=267 beta=277 A=[3] B=[] den={2: 1, 5: 1}
+tpos 3.9000 k=2 sq=True unt=False bad Ms={2: 10, 5: 1} alpha=267 beta=277 A=[3] B=[] den={2: 1, 5: 1}
+# progress {'Ms': 180000, 'sol': 300, 'tpos': 292, 'twin': 0, 'den_ok': 5} 9s
+tpos 3.7000 k=2 sq=True unt=False bad Ms={2: 10, 5: 2} alpha=267 beta=277 A=[3] B=[] den={2: 1, 5: 1}
+# progress {'Ms': 184000, 'sol': 320, 'tpos': 312, 'twin': 0, 'den_ok': 5} 10s
+tpos 3.6000 k=1 sq=True unt=False bad Ms={2: 11} alpha=267 beta=277 A=[3] B=[] den={5: 1}
+# progress {'Ms': 188000, 'sol': 321, 'tpos': 313, 'twin': 0, 'den_ok': 5} 10s
+tpos 3.4000 k=1 sq=True unt=False bad Ms={2: 11, 5: 1} alpha=267 beta=277 A=[3] B=[] den={5: 1}
+tpos 3.2000 k=1 sq=True unt=False bad Ms={2: 11, 5: 2} alpha=267 beta=277 A=[3] B=[] den={5: 1}
+tpos 1567.4545 k=1 sq=True unt=True intpart_off=1567 Ms={2: 11, 5: 5, 7: 4} alpha=1919811 beta=1919965 A=[3] B=[5] den={11: 1}
+# progress {'Ms': 192000, 'sol': 349, 'tpos': 341, 'twin': 0, 'den_ok': 6} 10s
+# progress {'Ms': 194000, 'sol': 349, 'tpos': 341, 'twin': 0, 'den_ok': 6} 10s
+# progress {'Ms': 200000, 'sol': 352, 'tpos': 344, 'twin': 0, 'den_ok': 6} 11s
+tpos 1356.4881 k=1 sq=True unt=True intpart_off=1356 Ms={2: 13, 3: 6} alpha=14926795 beta=14929913 A=[5, 13] B=[] den={1559: 1}
+# progress {'Ms': 210000, 'sol': 399, 'tpos': 391, 'twin': 0, 'den_ok': 7} 11s
+tpos 1267.1809 k=1 sq=True unt=True intpart_off=1267 Ms={2: 15, 3: 6} alpha=19903435 beta=19906553 A=[5] B=[] den={1559: 1}
+# progress {'Ms': 214000, 'sol': 421, 'tpos': 413, 'twin': 0, 'den_ok': 8} 11s
+# progress {'Ms': 216000, 'sol': 427, 'tpos': 419, 'twin': 0, 'den_ok': 8} 11s
+tpos 2609.5920 k=1 sq=True unt=True intpart_off=2609 Ms={2: 17, 3: 6} alpha=26538955 beta=26542073 A=[5] B=[] den={1559: 1}
+tpos 1723.6363 k=1 sq=True unt=True intpart_off=1723 Ms={2: 19, 3: 3} alpha=35386315 beta=35389433 A=[5] B=[] den={1559: 1}
+tpos 5225.6402 k=1 sq=True unt=True intpart_off=5225 Ms={2: 21, 3: 3} alpha=47182795 beta=47185913 A=[5, 11] B=[] den={1559: 1}
+tpos 2897.0725 k=1 sq=True unt=True intpart_off=2897 Ms={2: 22, 3: 3} alpha=62911435 beta=62914553 A=[5] B=[13] den={1559: 1}
+tpos 1718.8734 k=1 sq=True unt=True intpart_off=1718 Ms={2: 23} alpha=62897685 beta=62914553 A=[3, 5] B=[] den={4217: 1}
+tpos 17869.2861 k=1 sq=True unt=True intpart_off=17869 Ms={2: 24} alpha=83882955 beta=83886073 A=[5, 13] B=[] den={1559: 1}
+# progress {'Ms': 228000, 'sol': 599, 'tpos': 591, 'twin': 0, 'den_ok': 14} 13s
+tpos 7052.7402 k=1 sq=True unt=True intpart_off=7052 Ms={2: 26} alpha=335534945 beta=335544299 A=[5] B=[] den={1559: 1}
+tpos 5907742.5455 k=1 sq=True unt=True intpart_off=5907742 Ms={2: 29, 7: 1} alpha=4026531651 beta=4026531805 A=[3] B=[5] den={11: 1}
+tpos 109223543.1818 k=1 sq=True unt=True intpart_off=109223543 Ms={2: 34} alpha=51539607363 beta=51539607517 A=[3] B=[] den={11: 1}
+# done {'Ms': 229271, 'sol': 657, 'tpos': 649, 'twin': 0, 'den_ok': 17} 13s

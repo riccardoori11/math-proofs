@@ -1,0 +1,33 @@
+# Complete lists of baseless numbers in base b (a > 1 with f_b(a) = a). All entries re-verified exactly.
+# b | count | list | how completeness was checked
+2 | 0 | [] | trivial (no baseless numbers)
+3 | 0 | [] | trivial (no baseless numbers)
+4 | 3 | [6, 27, 46] | bl.c + check.py + Lean #eval
+5 | 2 | [12, 64] | bl.c + check.py + Lean #eval
+6 | 1 | [160] | bl.c + check.py + Lean #eval
+7 | 2 | [324, 928] | bl.c + check.py + Lean #eval
+8 | 2 | [405, 11645] | bl.c + check.py + Lean #eval
+9 | 6 | [12, 21, 196, 2075, 2172, 29869] | bl.c + check.py + Lean #eval
+10 | 1 | [8385] | bl.c + check.py + Lean #eval
+11 | 4 | [36, 405, 1257, 11225] | bl.c + check.py + Lean #eval
+12 | 4 | [189, 2673, 9738, 1677823] | bl.c + check.py + Lean #eval
+13 | 2 | [784, 1484] | bl.c + check.py + Lean #eval
+14 | 6 | [32, 261, 339, 679, 705, 1813] | bl.c + check.py + Lean #eval
+15 | 7 | [1656, 7872, 226061, 340300, 386528, 8989990, 488982340] | bl.c + Lean #eval
+16 | 6 | [20, 52, 845, 1204, 1491, 6253] | bl.c + Lean #eval
+17 | 2 | [721, 12384] | bl.c + Lean #eval
+18 | 2 | [25215, 819708] | bl.c + Lean #eval
+19 | 5 | [80, 117, 1536, 47089, 252840] | bl.c + Lean #eval
+20 | 4 | [45, 1026, 2245, 29030] | bl.c + Lean #eval
+21 | 7 | [559, 1060, 60160, 78660, 25662225, 223041476, 23299790860] | Lean #eval + compiled Lean
+22 | 7 | [2585, 3009, 5404, 52416, 3505408, 9006153, 46334001] | Lean #eval + compiled Lean
+23 | 2 | [5525, 3209470240] | Lean #eval + compiled Lean
+24 | 2 | [323844, 4441303293] | Lean #eval + compiled Lean
+25 | 3 | [30, 105, 2646] | Lean #eval + compiled Lean
+26 | 10 | [160, 800, 944, 2275, 2349, 3601, 4879, 6976, 118672, 141364127619] | Lean #eval + compiled Lean
+27 | 5 | [60, 7185, 17565, 525261, 468762117856] | compiled Lean only
+28 | 6 | [90, 1834, 7344, 10813578, 237825774, 313777825] | compiled Lean only
+29 | 8 | [150, 4375, 4480, 6105, 12771, 35968, 80423856, 236045985] | compiled Lean only
+
+# count, b=2..29: 0,0,3,2,1,2,2,6,1,4,4,2,6,7,6,2,2,5,4,7,7,2,2,3,10,5,6,8
+# largest, b=2..29: 0,0,46,64,160,928,11645,29869,8385,11225,1677823,1484,1813,488982340,6253,12384,819708,252840,29030,23299790860,46334001,3209470240,4441303293,2646,141364127619,468762117856,313777825,236045985

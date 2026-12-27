@@ -1,0 +1,13 @@
+
+/-! ## Bases 6 and 10 -/
+
+theorem search_6 : search 6 18 = [160] := by decide +kernel
+
+theorem search_10 : search 10 42 = [8385] := by decide +kernel
+
+end Baseless
+
+#print axioms Baseless.search_sound
+#print axioms Baseless.search_complete
+#print axioms Baseless.search_6
+#print axioms Baseless.search_10
