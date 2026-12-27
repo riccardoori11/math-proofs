@@ -1,2 +1,5 @@
 sources b9d42f5e342cd4e69bda653d37e9855fe4b603c6b99886fd22c8d422253a10bb
 region 10 true 1398168 ms CPU=264.039
+region 9 true 1520507 ms CPU=287.276
+region 8 true 1443338 ms CPU=306.865
+region 7 true 1626035 ms CPU=338.077

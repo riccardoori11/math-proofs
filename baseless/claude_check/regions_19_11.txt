@@ -2,3 +2,7 @@ sources b9d42f5e342cd4e69bda653d37e9855fe4b603c6b99886fd22c8d422253a10bb
 region 19 true 551983 ms CPU=116.479
 region 18 true 744739 ms CPU=131.117
 region 17 true 764464 ms CPU=144.230
+region 16 true 925104 ms CPU=158.278
+region 15 true 767768 ms CPU=167.082
+region 14 true 1145766 ms CPU=187.679
+region 13 true 901098 ms CPU=203.467
