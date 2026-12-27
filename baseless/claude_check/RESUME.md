@@ -6,8 +6,7 @@ Done and passed:
 - Compiled base-38 regions: 136..20 by Codex (`../pattern/compiled38.txt`); 19..13 and 10..0 here (`regions_*.txt`).
 
 Left:
-1. Regions 12 and 11. If the run was stopped, resume it; regions already recorded in the journal are skipped:
-   cd baseless/pattern && python3 fast_run.py 19 11 ../claude_check/regions_19_11.txt
+1. Regions 12 and 11: DONE. All 137 regions true, same checker hash b9d42f5e... (fast_run digest of Fast.lean, Main38.lean, compile38.sh).
 2. Cross-check bases 26-37 against Codex's lists (plugged in):
    cd baseless && nice -n 19 python3 -I claude_check/drive.py 26 37 6
    (first: cd claude_check && gcc -O2 -march=native -o indep indep.c -lpthread -lm)

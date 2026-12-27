@@ -6,3 +6,5 @@ region 16 true 925104 ms CPU=158.278
 region 15 true 767768 ms CPU=167.082
 region 14 true 1145766 ms CPU=187.679
 region 13 true 901098 ms CPU=203.467
+region 12 true 1438486 ms CPU=238.463
+region 11 true 1853121 ms CPU=249.900

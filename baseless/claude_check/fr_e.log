@@ -118,3 +118,41 @@ elapsed 983s 12 12
 elapsed 1020s 12 12
 elapsed 1080s 12 12
 elapsed 1165s 12 12
+elapsed 1370s 12 12
+elapsed 1373s 12 12
+elapsed 1373s 12 12
+elapsed 1381s 12 12
+elapsed 1440s 12 12
+region 12 true 1438486 ms CPU=238.463
+elapsed 69s 11 11
+elapsed 120s 11 11
+elapsed 180s 11 11
+elapsed 245s 11 11
+elapsed 350s 11 11
+elapsed 360s 11 11
+elapsed 420s 11 11
+elapsed 687s 11 11
+elapsed 688s 11 11
+elapsed 688s 11 11
+elapsed 688s 11 11
+elapsed 766s 11 11
+elapsed 929s 11 11
+elapsed 947s 11 11
+elapsed 949s 11 11
+elapsed 961s 11 11
+elapsed 1032s 11 11
+elapsed 1083s 11 11
+elapsed 1140s 11 11
+elapsed 1200s 11 11
+elapsed 1260s 11 11
+elapsed 1320s 11 11
+elapsed 1388s 11 11
+elapsed 1473s 11 11
+elapsed 1501s 11 11
+elapsed 1560s 11 11
+elapsed 1642s 11 11
+elapsed 1680s 11 11
+elapsed 1740s 11 11
+elapsed 1804s 11 11
+region 11 true 1853121 ms CPU=249.900
+regions 9 total CPU seconds 1596.695
