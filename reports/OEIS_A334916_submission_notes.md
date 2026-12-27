@@ -39,7 +39,7 @@ The terms already list a(38) = 324224 as the *smallest* baseless number in base 
 ### What you need before submitting
 
 - [ ] **A public URL.** The policy wants a link to a document or repository. This repo is local only. You could push it to GitHub, as a public repo or a reviewed snapshot, and link that. Nothing has been published yet.
-- [ ] **Verification finished.** As of writing, the last 20 of the 137 compiled Lean checks for base 38 are still running. See section 4.
+- [x] **Verification finished** (27 Dec 2026). All 137 compiled Lean checks pass, and the independent checker agrees on every base 3-38. See section 4.
 - [ ] Recheck the entry's [history](https://oeis.org/A334916/history) and pending edits right before submitting, in case someone answered it in the meantime.
 - [ ] **You can explain the proof** (Tao's test in the policy). Work through section 3 until you could present it without notes.
 - [ ] Credit Matej Veselovac (the sequence's author) and the [Math StackExchange thread](https://math.stackexchange.com/q/3658214) in your document.
@@ -48,7 +48,7 @@ The terms already list a(38) = 324224 as the *smallest* baseless number in base 
 
 ## 2. Optional: two new sequences (submit later, one at a time)
 
-Neither is in OEIS: on 27 Dec 2026, searches for the data and for "baseless" return only A334916. The data runs from n = 2 to n = 38. Every list was produced by Codex's search and checked against its own Lean data files. My independent checker agrees for every base from 3 to 25, and for 38. The cross-check of 26–37 is still pending (section 4).
+Neither is in OEIS: on 27 Dec 2026, searches for the data and for "baseless" return only A334916. The data runs from n = 2 to n = 38. Every list was produced by Codex's search and checked against its own Lean data files. My independent checker agrees on every base from 3 to 38.
 
 **Number of baseless numbers in base n**, n ≥ 2:
 ```
@@ -90,9 +90,9 @@ You'll need to be able to say this yourself.
 | Layer | What it shows | Status |
 |---|---|---|
 | Lean kernel | Steps 1–4, 6, 7; the base-38 example; the reduction of base 38 to 137 checks | Done. 15 modules rebuilt from source on 27 Dec, standard axioms only, no `sorry` or `native_decide` |
-| Compiled Lean run of the 137 checks | The hypothesis of `exact_result` | 117/137 passed (Codex); the last 20 are running now |
+| Compiled Lean run of the 137 checks | The hypothesis of `exact_result` | Done. All 137 pass: 136..20 by Codex, 19..0 rerun by Claude, same checker hash `b9d42f5e…` |
 | Codex's search `pattern.cpp` | Base 38 = {324224} | Done |
 | Codex's search `independent.c` | Base 38 = {324224} | Done |
-| Claude's checker `indep.c` (no shared code, exact integers) | Base 38 = {324224}; collection count 10,215,693,486 matches Codex's separate census | Done, 21 min on 6 cores |
+| Claude's checker `indep.c` (no shared code, exact integers) | Every base 3–38 matches Codex's lists exactly. Base 38 = {324224}, and its collection count 10,215,693,486 matches Codex's separate census | Done |
 
 Accurate wording: **a computer-assisted proof with a Lean-checked reduction**. The final 137 checks run as compiled code, not in the Lean kernel. Don't call it "fully kernel-verified".
