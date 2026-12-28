@@ -1,20 +1,14 @@
 # Lean build output and Mathlib cache (several GB). Rebuild with:
-#   cd leanproofs && lake exe cache get && lake build
+#   cd lean && lake exe cache get && lake build
 .lake/
 
-# Compiled binaries. Rebuild them from the .c / .cpp / .lean sources next to them.
-baseless/bl
-baseless/bl_par
-baseless/proto2_lean
-baseless/cands_native
-baseless/claude_check/indep
-baseless/lean/scratch_checker/p
-baseless/lean/scratch_checker/proto2
-baseless/lean/scratch_checker/cands_native
-A403965/bsearch
-A403965/faulhaber_check
-A403965/at_check
-A403632/code/stuck
+# Local-only files: third-party papers, old binaries, build logs
+local/
+
+# Compiled programs (rebuild from the .c / .cpp sources next to them)
+results/oeis-a334916-baseless-numbers/independent-check/indep
+results/oeis-a334916-baseless-numbers/codex/pattern
+results/oeis-a334916-baseless-numbers/codex/independent
 
 # Python caches
 __pycache__/

@@ -1,0 +1,21 @@
+name = "math_proofs"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Conjectures", "ProofAudit"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.38.0-rc2"
+
+[[lean_lib]]
+name = "Conjectures"
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofAudit"

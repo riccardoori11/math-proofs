@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these proofs or verification code, cite the repository and the specific result folder and commit, and cite the original problem source (for example the OEIS entry)."
+type: software
+title: "Math proofs"
+authors:
+  - name: "Riccardo"
+    website: "https://github.com/riccardoori11"
+repository-code: "https://github.com/riccardoori11/math-proofs"
+keywords:
+  - OEIS
+  - number theory
+  - Lean 4
+  - formal verification
+  - computer-assisted proof
+abstract: >-
+  Answers to open problems from the OEIS with Lean 4 proofs and
+  reproducible verification code. Each result states its formalization
+  scope and sources. Work is AI-assisted (OpenAI Codex and Claude).
